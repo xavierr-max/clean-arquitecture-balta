@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/tests/">
+    <Project Path="Balta.Domain.Test/Balta.Domain.Test.csproj" />
+  </Folder>
+  <Project Path="Balta.Domain/Balta.Domain.csproj" />
+</Solution>
